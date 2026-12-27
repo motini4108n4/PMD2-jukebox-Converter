@@ -1,20 +1,57 @@
 # PMD2-jukebox Converter
 
-Windows x64 向けの非公式変換ツールです。空・時・闇の日本語版を対象とします。所有するROMを指定してください。ROM、ゲーム音声、カバー画像は同梱していません。海外版は未検証です。
+『ポケモン不思議のダンジョン 時の探検隊/闇の探検隊/空の探検隊』の`.nds`ファイルから音声を抽出し、曲名やタグ情報を付けて一般的な音声形式へ変換するWindows向けアプリです。
 
-`PMD2-jukebox_Converter.exe` を起動し、ROMと出力先を指定して曲を選択します。WAV、FLAC、MP3、ALAC、曲別・共通ループ、目標時間、フェード、タグ、任意のローカルカバーに対応します。曲名言語とUI言語は独立しています。既存出力は保護します。
+## 動作環境
 
-CLIの例を示します。
+- Windows 10以降、64ビット
 
-~~~powershell
-.\PMD2-jukebox_Converter.exe --cli 'C:\path\game.nds' --list
-.\PMD2-jukebox_Converter.exe --cli 'C:\path\game.nds' --ids 2 16 --output 'C:\path\new-output' --format FLAC --passes 2
-~~~
+## 使い方
 
-時・闇の冒頭修正、曲名の根拠、ループの未確認事項は `OPENING_FIX.md` と `data/title_normalization_v7.json` を参照してください。照合詳細から内部IDと根拠を確認できます。
+1. 自分で吸い出したポケモン不思議のダンジョン 時の探検隊/闇の探検隊/空の探検隊の`.nds`ROMを任意の場所へコピーします。
+2. ZIPを展開し、同梱ファイルやフォルダーを移動せずに`PMD2-jukebox_Converter.exe`を起動します。
+3. `.nds`ファイルを選択します。
+4. 出力形式、GUI表示言語、曲名の言語、曲の選択、ループ設定、目標再生時間、クロスフェード、並列処理数、メタデータ、カバーアートを設定します。
+5. 変換を開始します。処理中の一括変換はアプリから停止できます。
 
-実測結果と残る確認事項は `VALIDATION_RELEASE.md` にまとめています。配布ZIPにはROM、試聴音声、個別実行ログは含めていません。
+## 変換機能とメタデータ
 
-Windows 10/11 x64 と Microsoft Visual C++ 2015–2022 x64 Redistributable が必要です。Microsoftの再配布DLLは同梱していません。ビルド方法と第三者ライセンスは `BUILD_AND_REPRODUCE.md`、`THIRD_PARTY.md` を参照してください。
+- WAV、MP3、ALAC、FLACへの変換
+- 曲名出力は日本語（ひらがな・漢字）と英語に対応し、GUI表示言語は独立して設定できます。
+- 手動ループ回数、または目標時間に合わせた自動ループ回数
+- ループのクロスフェードと並列変換
+- タイトル、アーティスト、アルバム、作曲者、ジャンル、トラック番号のタグ
+- 利用可能な画像を使ったカバーアートの埋め込み
 
-タグは Mutagen 1.48.1 を使用し、FFmpeg は USUM/GTI と共通の音声用ビルドです。標準のカバーアートは付属しません。カバーが必要な場合は自分の PNG/JPEG/BMP 画像を指定してください。
+日本語版の3作品を検証済みです。曲名照合・冒頭修正・ループの検証状況は [OPENING_FIX.md](OPENING_FIX.md) と [VALIDATION_RELEASE.md](VALIDATION_RELEASE.md) を参照してください。
+
+## 出力先
+
+選択した出力先親フォルダーの中に`output`フォルダーを作成し、変換したファイルを保存します。既定の親フォルダーはEXEと同じ場所です。GUIのボタンから別の親フォルダーを選択できます。ログはEXEと同じ場所の`logs`フォルダーに保存されます。
+
+## 補足
+
+- 曲名が登録されていない曲を一括変換に含めるかどうかは、画面上の該当設定で選択できます。
+- 使用可能なカバー画像を選択すると、タグに埋め込まれます。画像が見つからない場合はカバーなしで出力します。カバー画像は同梱していません。
+- このアプリにはゲームデータや変換済み楽曲は含まれません。利用権限のあるファイルをご自身で用意してください。
+- 起動しない場合は [Microsoft Visual C++ x64 再頒布パッケージ](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) をインストールしてください。
+- 空の探検隊のみ実験的に北米版・欧州版に対応していますが、変換動作は未検証です。
+
+## クレジット
+
+コード: Codex
+
+曲名設定、設定内容、修正など: もちち（motiti）
+
+## ライセンス
+
+アプリの自作コードは GPL-3.0-or-later です。第三者ソフトウェアや素材には各ライセンスが適用されます。
+
+- [LICENSE](LICENSE)：アプリのライセンス本文
+- [LICENSE_SCOPE.md](LICENSE_SCOPE.md)：ライセンスの適用範囲
+- [THIRD_PARTY.md](THIRD_PARTY.md)：第三者ライセンスとクレジット
+- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md)：ビルド・再現手順
+- Windows x64配布ZIP内：`LICENSE`、`THIRD_PARTY.md`、`licenses/` と `runtime/`にライセンス・通知を収録しています。
+- [対応ソース一式](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.0-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
+
+ゲームの名称・商標・楽曲・画像等の権利は各権利者に帰属します。本ツールは非公式のファン制作物です。
