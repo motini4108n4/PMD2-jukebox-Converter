@@ -1,20 +1,57 @@
 # PMD2-jukebox Converter
 
-An audio conversion tool for Windows x64, supporting Japanese editions of Pokémon Mystery Dungeon: Explorers of Sky, Time and Darkness. Select your own ROM. No ROMs, game audio or cover art are included. Other regions have not been verified.
+A Windows application for extracting audio from `.nds` files of Pokémon Mystery Dungeon: Explorers of Time, Explorers of Darkness, and Explorers of Sky and converting it into common audio formats with track names and metadata.
 
-Launch PMD2-jukebox_Converter.exe, choose a ROM and output directory, and select tracks. The tool supports WAV, FLAC, MP3 and ALAC, per-track and shared loop settings, target duration, fades, metadata tags and a user-selected local cover. Track-title language is independent of UI language. Existing outputs are protected.
+## System requirements
 
-CLI examples:
+- Windows 10 or later, 64-bit
 
-~~~powershell
-.\PMD2-jukebox_Converter.exe --cli 'C:\path\game.nds' --list
-.\PMD2-jukebox_Converter.exe --cli 'C:\path\game.nds' --ids 2 16 --output 'C:\path\new-output' --format FLAC --passes 2
-~~~
+## How to use
 
-See OPENING_FIX.md and data/title_normalization_v7.json for the Time/Darkness opening repair, track title evidence and remaining loop verification. Track details show internal IDs and evidence.
+1. Copy your own dumped `.nds` ROM of Pokémon Mystery Dungeon: Explorers of Time, Explorers of Darkness, or Explorers of Sky to a location of your choice.
+2. Extract the ZIP and launch `PMD2-jukebox_Converter.exe` without moving any of the included files or folders.
+3. Select the `.nds` file.
+4. Set the output format, GUI language, track-name language, track selection, loop options, target playback duration, crossfade, parallel worker count, metadata, and cover art.
+5. Start conversion. You can stop a batch in progress from the application.
 
-See VALIDATION_RELEASE.md for verified and unverified items. The distribution does not include ROMs, game recordings or private run logs.
+## Conversion and metadata
 
-Requires Windows 10/11 x64 and the Microsoft Visual C++ 2015–2022 x64 Redistributable. Microsoft redistributable DLLs are not bundled. See BUILD_AND_REPRODUCE.md and THIRD_PARTY.md for build and license details.
+- WAV, MP3, ALAC, and FLAC output
+- Japanese (hiragana or kanji) and English track names, with independently selectable GUI language
+- Manual loop count or automatic loop count based on a target duration
+- Loop crossfade and parallel conversion
+- Title, artist, album, composer, genre, and track number tags
+- Cover art embedding from a usable image
 
-Metadata uses Mutagen 1.48.1 with the same audio-focused FFmpeg build as USUM/GTI. No default cover artwork is shipped. Choose your own PNG/JPEG/BMP if desired.
+The Japanese editions of all three games have been tested. See [OPENING_FIX.md](OPENING_FIX.md) and [VALIDATION_RELEASE.md](VALIDATION_RELEASE.md) for track-title matching, opening repairs, and loop verification status.
+
+## Output location
+
+The application creates an `output` folder in the selected output parent folder and saves converted files there. By default, the parent is the folder containing the EXE. You can select another parent folder using the GUI button. Logs are saved in the `logs` folder beside the EXE.
+
+## Additional notes
+
+- Choose whether to include tracks without registered titles in a batch using the corresponding setting.
+- When you select a usable cover image, it is embedded in the metadata. If the image is unavailable, the output has no cover. Cover images are not included.
+- The application contains no game data or converted music. Provide your own files that you are authorized to use.
+- If the application does not start, install the [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+- North American and European editions of Explorers of Sky have experimental support, but conversion has not been verified.
+
+## Credits
+
+Code: Codex
+
+Track naming, configuration, fixes, and other adjustments: もちち (motiti)
+
+## Licenses
+
+The original application code is licensed under GPL-3.0-or-later. Third-party software and materials are subject to their respective licenses.
+
+- [LICENSE](LICENSE): application license text
+- [LICENSE_SCOPE.md](LICENSE_SCOPE.md): license scope
+- [THIRD_PARTY.md](THIRD_PARTY.md): third-party license notices and credits
+- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md): build and reproduction instructions
+- Inside the Windows x64 distribution ZIP: license texts and notices are included in `LICENSE`, `THIRD_PARTY.md`, and `licenses/` and `runtime/`.
+- [Corresponding sources](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.0-source): application and third-party component sources and build materials.
+
+Rights to game names, trademarks, music and images remain with their respective owners. This is an unofficial fan-made tool.
