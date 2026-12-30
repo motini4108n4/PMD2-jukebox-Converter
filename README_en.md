@@ -23,7 +23,7 @@ A Windows application for extracting audio from `.nds` files of Pokémon Mystery
 - Title, artist, album, composer, genre, and track number tags
 - Cover art embedding from a usable image
 
-The Japanese editions of all three games have been tested. See [OPENING_FIX.md](OPENING_FIX.md) and [VALIDATION_RELEASE.md](VALIDATION_RELEASE.md) for track-title matching, opening repairs, and loop verification status.
+Track-title matching, opening repairs, and loop checks were performed on the Japanese editions of all three games. Waveform agreement has not been confirmed for every track. See the [validation report](VALIDATION_RELEASE.md) for the tested scope and outstanding checks.
 
 ## Output location
 
