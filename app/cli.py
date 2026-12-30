@@ -7,7 +7,7 @@ if hasattr(sys.stderr,"reconfigure"): sys.stderr.reconfigure(encoding="utf-8",er
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("--version",action="version",version="PMD2-jukebox Converter v1.1")
+    p.add_argument("--version",action="version",version="PMD2-jukebox Converter v1.1.1")
     p.add_argument("rom",type=Path)
     p.add_argument("--list",action="store_true")
     select=p.add_mutually_exclusive_group()

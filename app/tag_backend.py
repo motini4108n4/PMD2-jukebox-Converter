@@ -98,6 +98,12 @@ def tag_file(path, tags, cover_bytes=None, cover_mime="image/png"):
         pic.type = 3
         f.add_picture(pic)
     for key, value in tags.items():
+        # Vorbis Comment uses DATE for the recording/release date, including year-only values.
+        if key == "year":
+            f.pop("year", None)
+            if value:
+                f["date"] = [value]
+            continue
         if key == "track" and value:
             number, _, total = value.partition("/")
             f["tracknumber"] = [number]

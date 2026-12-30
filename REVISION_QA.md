@@ -22,3 +22,10 @@ This revision retains the previously distributed v1.0 Windows x64 application an
 - These results apply to the three tested Japanese editions. They do not mean that each earlier recording made with the standard RTC had identical audio.
 
 - Controlled 12-track timing (Core i7-12700, 32 GB RAM): 4 workers 31.84 s; 8 workers 26.06 s; all 12 output file SHA-256 values equal. Performance depends on hardware and workload.
+
+## v1.1.1 release-year metadata verification
+
+- Three verified Japanese editions, four output formats each: 12/12 actual conversions matched the corresponding v1.1 decoded PCM, filenames, existing metadata and test artwork. All nine lossless outputs additionally matched the v1.1 all-track PCM baseline.
+- Time and Darkness use 2007; Sky uses 2009. The year is written as ID3 TDRC for MP3/WAV, Vorbis DATE for FLAC and the MP4 date atom for ALAC. No independent YEAR field is emitted in FLAC.
+- All three ROM catalog listings (including loop data) were exactly unchanged. Game/region mapping covers the recognized Japanese, North American and European game codes; actual conversion testing used only the three verified Japanese ROMs.
+- The emulator, loop/length and encoding processing were not changed.

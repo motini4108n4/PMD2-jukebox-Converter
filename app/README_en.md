@@ -26,6 +26,11 @@ The verified Japanese Explorers of Time and Darkness ROMs use a shared 102-track
 
 Known non-looping tracks do not receive a fade-out. For PCM16, an edge frame is silent when all channels have absolute amplitude at most 32 (about -60.2 dBFS). A continuous silent edge of at least one second is shortened to leave precisely 0.5 seconds. Entirely silent data, shorter edges, internal pauses, looped tracks and tracks with unknown loop status are not altered by this edge processing.
 
+## Changes in v1.1.1
+
+- The year tag now uses the original Japanese release year in all languages and regions: 2007 for Explorers of Time/Darkness and 2009 for Explorers of Sky.
+- Existing audio processing, loop handling, track titles and other tags are unchanged.
+
 ## Changes in v1.1
 
 - Up to eight parallel conversions can be selected (default: two); choose a level appropriate for the available RAM and CPU resources. The original audio processing and loop handling remain unchanged.

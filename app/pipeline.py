@@ -22,6 +22,8 @@ ALBUMS_EN = {"sky":"Pokémon Mystery Dungeon: Explorers of Sky",
 # Game-wide soundtrack credits; not per-track composition attribution.
 COMPOSERS_JA={k:"飯吉新,坂本英城,いとうけいすけ" for k in ALBUMS}
 COMPOSERS_EN={k:"Arata Iiyoshi,Hideki Sakamoto,Keisuke Ito" for k in ALBUMS}
+RELEASE_YEARS={"time":"2007","dark":"2007","sky":"2009"}
+
 
 def composer_for(game, title_language="ja", choice="game", custom=""):
     if choice=="none": return ""
@@ -311,6 +313,7 @@ def convert_one(path, scan, row, settings, cancel, log):
         image,mime=cover_bytes(cover) if cover else (None,"image/png")
         metadata={"title":title,"artist":artist,"album":album,"albumartist":artist,
                   "genre":genre,"composer":composer,"track":f"{number}/{len(scan['records'])}",
+                  "year":RELEASE_YEARS[scan["game"]],
                   "comment":tags["COMMENT"]}
         if cancel.is_set(): raise Cancelled()
         tag_file(stage,metadata,image,mime)

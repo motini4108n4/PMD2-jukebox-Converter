@@ -94,7 +94,7 @@ class UnifiedLayout:
                 self._header_icon=tk.PhotoImage(master=self.root,data=base64.b64encode(frame),format="png")
                 ttk.Label(header,image=self._header_icon).pack(side="left",padx=(0,6))
                 break
-        ttk.Label(header,text="PMD2-jukebox Converter v1.1",font=("Segoe UI",17,"bold")).pack(side="left")
+        ttk.Label(header,text="PMD2-jukebox Converter v1.1.1",font=("Segoe UI",17,"bold")).pack(side="left")
         selectors=ttk.Frame(top);selectors.pack(fill="x",pady=(5,0))
         ttk.Label(selectors,text=self.tr("作品")).pack(side="left",padx=(4,5))
         self.info=ttk.Label(selectors,text=self.info_text() or self.tr("自動判定"),width=26)

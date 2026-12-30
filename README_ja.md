@@ -26,6 +26,11 @@ Windows 10/11 x64 と Microsoft Visual C++ 2015–2022 x64 Redistributable が�
 
 ループなしと判定された曲はフェードアウトを適用しません。PCM16で全チャンネルの絶対振幅が32以下（約-60.2dBFS）の連続無音が曲の先頭・末尾に1秒以上ある場合、その端は0.5秒残して短縮します。全無音・1秒未満の端・曲中の間・ループ曲はこの処理で変更しません。未確認のループ状態には適用しません。
 
+## v1.1.1 の変更点
+
+- 年タグを日本での初発売年に統一：時・闇の探検隊は2007年、空の探検隊は2009年。言語・地域によらず共通です。
+- 音声処理・ループ、既存の曲名・他タグは変更していません。
+
 ## v1.1 の変更点
 
 - 並列処理数を最大8（既定2）まで指定できます。利用可能なRAMやCPU負荷を考えて設定してください。既存の音声・ループ処理は変更していません。
@@ -39,7 +44,7 @@ Windows 10/11 x64 と Microsoft Visual C++ 2015–2022 x64 Redistributable が�
 The matching application source and build scripts are in [app/](app/). See [BUILD_FROM_REPOSITORY.md](BUILD_FROM_REPOSITORY.md) for the repository layout, dependency sources, and SHA-256 verification.
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1 release](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.1)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1.1 release](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.1.1)
 
 V1.1 の検証: 日本語版3作品の全357曲について、4並列と8並列のPCMが全長一致し、通常DeSmuMEで確認した自然な録音とも一致しました。Core i7-12700、32 GB RAMで12曲を比較した結果、31.84秒から26.06秒（18.2%短縮）となり、12曲すべての出力SHA-256が一致しました。速度は環境・曲数によって異なります。
 

@@ -124,7 +124,7 @@ class App(UnifiedLayout):
     def __init__(self,root):
         self.root=root; self.cfg=load_settings(); self.vars={}; self.events=queue.Queue()
         self.scan=None; self.checked_ids=None; self.completed=0; self.total=0; self.cancel=threading.Event(); self.busy=False; self.save_timer=None
-        self.root.title("PMD2-jukebox Converter v1.1")
+        self.root.title("PMD2-jukebox Converter v1.1.1")
         self.root.geometry(f"{min(1250,max(900,root.winfo_screenwidth()-60))}x{min(970,max(700,root.winfo_screenheight()-80))}"); self.root.minsize(900,700)
         self._load_translations()
         for k,v in self.cfg.items():
