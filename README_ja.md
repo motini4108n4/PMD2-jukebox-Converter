@@ -1,57 +1,46 @@
 # PMD2-jukebox Converter
 
-『ポケモン不思議のダンジョン 時の探検隊/闇の探検隊/空の探検隊』の`.nds`ファイルから音声を抽出し、曲名やタグ情報を付けて一般的な音声形式へ変換するWindows向けアプリです。
+Windows x64 向けの非公式変換ツールです。空・時・闇の日本語版を対象とします。所有するROMを指定してください。ROM、ゲーム音声、カバー画像は同梱していません。海外版は未検証です。
 
-## 動作環境
+`PMD2-jukebox_Converter.exe` を起動し、ROMと出力先を指定して曲を選択します。WAV、FLAC、MP3、ALAC、曲別・共通ループ、目標時間、フェード、タグ、任意のローカルカバーに対応します。曲名言語とUI言語は独立しています。既存出力は保護します。
 
-- Windows 10以降、64ビット
+CLIの例を示します。
 
-## 使い方
+~~~powershell
+.\PMD2-jukebox_Converter.exe --cli 'C:\path\game.nds' --list
+.\PMD2-jukebox_Converter.exe --cli 'C:\path\game.nds' --ids 2 16 --output 'C:\path\new-output' --format FLAC --passes 2
+~~~
 
-1. 自分で吸い出したポケモン不思議のダンジョン 時の探検隊/闇の探検隊/空の探検隊の`.nds`ROMを任意の場所へコピーします。
-2. ZIPを展開し、同梱ファイルやフォルダーを移動せずに`PMD2-jukebox_Converter.exe`を起動します。
-3. `.nds`ファイルを選択します。
-4. 出力形式、GUI表示言語、曲名の言語、曲の選択、ループ設定、目標再生時間、クロスフェード、並列処理数、メタデータ、カバーアートを設定します。
-5. 変換を開始します。処理中の一括変換はアプリから停止できます。
+時・闇の冒頭修正、曲名の根拠、ループの未確認事項は `OPENING_FIX.md` と `data/title_normalization_v7.json` を参照してください。照合詳細から内部IDと根拠を確認できます。
 
-## 変換機能とメタデータ
+実測結果と残る確認事項は `VALIDATION_RELEASE.md` にまとめています。配布ZIPにはROM、試聴音声、個別実行ログは含めていません。
 
-- WAV、MP3、ALAC、FLACへの変換
-- 曲名出力は日本語（ひらがな・漢字）と英語に対応し、GUI表示言語は独立して設定できます。
-- 手動ループ回数、または目標時間に合わせた自動ループ回数
-- ループのクロスフェードと並列変換
-- タイトル、アーティスト、アルバム、作曲者、ジャンル、トラック番号のタグ
-- 利用可能な画像を使ったカバーアートの埋め込み
+Windows 10/11 x64 と Microsoft Visual C++ 2015–2022 x64 Redistributable が必要です。Microsoftの再配布DLLは同梱していません。ビルド方法と第三者ライセンスは `BUILD_AND_REPRODUCE.md`、`THIRD_PARTY.md` を参照してください。
 
-日本語版3作品を対象に曲名照合・冒頭修正・ループの検証を行いました。全曲の波形一致を確認したわけではありません。確認済みの範囲と未確認の項目は [検証記録](VALIDATION_RELEASE.md) を参照してください。
+タグは Mutagen 1.48.1 を使用し、FFmpeg は USUM/GTI と共通の音声用ビルドです。標準のカバーアートは付属しません。カバーが必要な場合は自分の PNG/JPEG/BMP 画像を指定してください。
 
-## 出力先
 
-選択した出力先親フォルダーの中に`output`フォルダーを作成し、変換したファイルを保存します。既定の親フォルダーはEXEと同じ場所です。GUIのボタンから別の親フォルダーを選択できます。ログはEXEと同じ場所の`logs`フォルダーに保存されます。
+## 時・闇版の曲順とタイトル
 
-## 補足
+確認済み日本語版の時・闇の探検隊は、共通の登録済み102曲を採用します。曲順・日本語（漢字／かな）・英語タイトルは `data/time_dark_track_order.json` を使用し、ゲーム音声・楽器バンク・ループ情報は入力した各ROM固有のデータをそのまま使用します。ID0064を1曲目に配置し、ID0001と未登録曲は対象外です。登録済み未使用曲は末尾の3曲として扱います。空の探検隊は従来のジュークボックス順・対応表を使用します。
 
-- 曲名が登録されていない曲を一括変換に含めるかどうかは、画面上の該当設定で選択できます。
-- 使用可能なカバー画像を選択すると、タグに埋め込まれます。画像が見つからない場合はカバーなしで出力します。カバー画像は同梱していません。
-- このアプリにはゲームデータや変換済み楽曲は含まれません。利用権限のあるファイルをご自身で用意してください。
-- 起動しない場合は [Microsoft Visual C++ x64 再頒布パッケージ](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) をインストールしてください。
-- 空の探検隊のみ実験的に北米版・欧州版に対応していますが、変換動作は未検証です。
+ループなしと判定された曲はフェードアウトを適用しません。PCM16で全チャンネルの絶対振幅が32以下（約-60.2dBFS）の連続無音が曲の先頭・末尾に1秒以上ある場合、その端は0.5秒残して短縮します。全無音・1秒未満の端・曲中の間・ループ曲はこの処理で変更しません。未確認のループ状態には適用しません。
 
-## クレジット
+## v1.1 の変更点
 
-コード: Codex
+- 並列処理数を最大8（既定2）まで指定できます。利用可能なRAMやCPU負荷を考えて設定してください。既存の音声・ループ処理は変更していません。
+- 検証済みの日本語版ROMでは、起動時に読まれる2回のRTC応答だけを同一の実測値に揃え、その後は標準RTCのまま動作します。音声を加工せずに、收録ごとの演奏差の原因を抑えるための処理です。所定の起動時読み取りを確認できない場合は録音開始前に停止し、未検証ROMでは標準RTCを使用します。
+- 曲名を「時の海を越えて」、英語の「Sentry Duty」に修正しました。
+- 作曲者タグには作品全体の音楽担当クレジットを指定できます。既定値は曲名言語に対応した `飯吉新,坂本英城,いとうけいすけ` または `Arata Iiyoshi,Hideki Sakamoto,Keisuke Ito` です。曲ごとの個別作曲者を示すものではありません。日本語・英語・任意入力・なしを選べ、従来のアーティストやアルバムの設定は保たれます。ジャンルの既定値は全UI言語共通の `Soundtrack` です。
 
-曲名設定、設定内容、修正など: もちち（motiti）
+作曲者クレジットの確認資料： [ノイジークロークの制作実績](https://www.noisycroak.co.jp/works/product/pokedan_timedark.html)、[任天堂公式取扱説明書（空の探検隊）](https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_PokemonMysteryDungeonExplorersOfSky_EN.pdf#page=29)。
 
-## ライセンス
 
-アプリの自作コードは GPL-3.0-or-later です。第三者ソフトウェアや素材には各ライセンスが適用されます。
+The matching application source and build scripts are in [app/](app/). See [BUILD_FROM_REPOSITORY.md](BUILD_FROM_REPOSITORY.md) for the repository layout, dependency sources, and SHA-256 verification.
 
-- [LICENSE](LICENSE)：アプリのライセンス本文
-- [LICENSE_SCOPE.md](LICENSE_SCOPE.md)：ライセンスの適用範囲
-- [THIRD_PARTY.md](THIRD_PARTY.md)：第三者ライセンスとクレジット
-- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md)：ビルド・再現手順
-- Windows x64配布ZIP内：`LICENSE`、`THIRD_PARTY.md`、`licenses/` と `runtime/`にライセンス・通知を収録しています。
-- [対応ソース一式](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.0-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
 
-ゲームの名称・商標・楽曲・画像等の権利は各権利者に帰属します。本ツールは非公式のファン制作物です。
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1 release](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.1)
+
+V1.1 の検証: 日本語版3作品の全357曲について、4並列と8並列のPCMが全長一致し、通常DeSmuMEで確認した自然な録音とも一致しました。Core i7-12700、32 GB RAMで12曲を比較した結果、31.84秒から26.06秒（18.2%短縮）となり、12曲すべての出力SHA-256が一致しました。速度は環境・曲数によって異なります。
+
+[検証結果](REVISION_QA.md)

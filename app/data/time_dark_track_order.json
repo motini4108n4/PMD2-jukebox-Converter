@@ -1,0 +1,827 @@
+{
+  "schema": 1,
+  "scope": "Japanese Explorers of Time / Darkness; common 102-track title and album order table; source audio/loop remain edition-specific",
+  "sources": {
+    "time_track_order_sha256": "78bd9b194a800915552e25b56846b75815a5740e80c90915092aa00b8db6b2dd",
+    "darkness_order_sha256": "08bda390cd06150f8ec57d9df1c11ed4bc71dc59d91e4fbf746559505b8f31e2",
+    "kana_resolution": "ID 8 Time value; IDs 4,5,80 Darkness value; shared kana-only estimated alternate annotations removed when JP/EN have no equivalent. Annotation evidence retained."
+  },
+  "records": [
+    {
+      "id": 64,
+      "track_number": 1,
+      "title_ja": "ポケモン探検隊のテーマ (時・闇)",
+      "title_ja_kana": "ポケモンたんけんたいのテーマ (とき・やみ)",
+      "title_en": "Pokémon Exploration Team Theme (Time and Darkness)",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 2,
+      "track_number": 2,
+      "title_ja": "トップメニュー",
+      "title_ja_kana": "トップメニュー",
+      "title_en": "Top Menu Theme",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 6,
+      "track_number": 3,
+      "title_ja": "ようこそ！ポケモン達の世界へ！",
+      "title_ja_kana": "ようこそ！ ポケモンたちのせかいへ！",
+      "title_en": "Welcome to the World of Pokémon!",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 87,
+      "track_number": 4,
+      "title_ja": "夕暮れの海岸で (イントロ)",
+      "title_ja_kana": "ゆうぐれのかいがんで (イントロ)",
+      "title_en": "On the Beach at Dusk (Intro only)",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 69,
+      "track_number": 5,
+      "title_ja": "夕暮れの海岸で",
+      "title_ja_kana": "ゆうぐれのかいがんで",
+      "title_en": "On the Beach at Dusk",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 21,
+      "track_number": 6,
+      "title_ja": "海岸の洞窟",
+      "title_ja_kana": "かいがんのどうくつ",
+      "title_en": "Beach Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 14,
+      "track_number": 7,
+      "title_ja": "奥底に潜むもの",
+      "title_ja_kana": "おくそこに ひそむもの",
+      "title_en": "In the Depths of the Pit",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 130,
+      "track_number": 8,
+      "title_ja": "タイトルキャッチ",
+      "title_ja_kana": "タイトルキャッチ",
+      "title_en": "Title Theme",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 7,
+      "track_number": 9,
+      "title_ja": "プクリンのギルド",
+      "title_ja_kana": "プクリンのギルド",
+      "title_en": "Wigglytuff's Guild",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 73,
+      "track_number": 10,
+      "title_ja": "親方プクリン",
+      "title_ja_kana": "おやかたプクリン",
+      "title_en": "Guildmaster Wigglytuff",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 70,
+      "track_number": 11,
+      "title_ja": "おやすみなさい",
+      "title_ja_kana": "おやすみなさい",
+      "title_en": "Goodnight",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 8,
+      "track_number": 12,
+      "title_ja": "プクリンのギルド ライトアレンジ",
+      "title_ja_kana": "プクリンのギルド ライトアレンジ",
+      "title_en": "Wigglytuff's Guild Remix",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: プクリンのギルド ライトアレンジ; original Darkness: プクリンのギルド ライトアレンジ (べつばん・すいてい)"
+    },
+    {
+      "id": 22,
+      "track_number": 13,
+      "title_ja": "湿った岩場",
+      "title_ja_kana": "しめったいわば",
+      "title_en": "Drenched Bluff",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 5,
+      "track_number": 14,
+      "title_ja": "依頼クリア！",
+      "title_ja_kana": "いらいクリア！",
+      "title_en": "Job Clear!",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: いらいクリア！ (べつばん・すいてい); original Darkness: いらいクリア！"
+    },
+    {
+      "id": 19,
+      "track_number": 15,
+      "title_ja": "探検失敗...",
+      "title_ja_kana": "たんけんしっぱい...",
+      "title_en": "Mission Failure",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 20,
+      "track_number": 16,
+      "title_ja": "探検成功！",
+      "title_ja_kana": "たんけんせいこう！",
+      "title_en": "Mission Success",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 9,
+      "track_number": 17,
+      "title_ja": "トレジャータウン",
+      "title_ja_kana": "トレジャータウン",
+      "title_en": "Treasure Town",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 131,
+      "track_number": 18,
+      "title_ja": "ほのぼの",
+      "title_ja_kana": "ほのぼの",
+      "title_en": "Heartwarming",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 74,
+      "track_number": 19,
+      "title_ja": "湧き上がる不安",
+      "title_ja_kana": "わきあがるふあん",
+      "title_en": "Growing Anxiety",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 76,
+      "track_number": 20,
+      "title_ja": "大変だ！",
+      "title_ja_kana": "たいへんだ！",
+      "title_en": "Oh No!",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 23,
+      "track_number": 21,
+      "title_ja": "トゲトゲ山",
+      "title_ja_kana": "トゲトゲやま",
+      "title_en": "Mt. Bristle",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 15,
+      "track_number": 22,
+      "title_ja": "ボスバトル！",
+      "title_ja_kana": "ボスバトル！",
+      "title_en": "Boss Battle!",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 78,
+      "track_number": 23,
+      "title_ja": "時の歯車 ライトアレンジ",
+      "title_ja_kana": "ときのはぐるま ライトアレンジ",
+      "title_en": "Time Gear Remix",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 4,
+      "track_number": 24,
+      "title_ja": "見張り番",
+      "title_ja_kana": "みはりばん",
+      "title_en": "The Gatekeepers",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: みはりばん (べつばん・すいてい); original Darkness: みはりばん"
+    },
+    {
+      "id": 65,
+      "track_number": 25,
+      "title_ja": "見張り番 (パーフェクト)",
+      "title_ja_kana": "みはりばん (パーフェクト)",
+      "title_en": "Perfect Sentry Duty",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 66,
+      "track_number": 26,
+      "title_ja": "見張り番 (よくできました)",
+      "title_ja_kana": "みはりばん (よくできました)",
+      "title_en": "Good Sentry Duty",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 67,
+      "track_number": 27,
+      "title_ja": "見張り番 (まあまあ)",
+      "title_ja_kana": "みはりばん (まあまあ)",
+      "title_en": "Decent Sentry Duty",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 68,
+      "track_number": 28,
+      "title_ja": "見張り番 (ぜんぜんダメ)",
+      "title_ja_kana": "みはりばん (ぜんぜんダメ)",
+      "title_en": "Failed Sentry Duty",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 13,
+      "track_number": 29,
+      "title_ja": "お尋ね者だ！",
+      "title_ja_kana": "おたずねものだ！",
+      "title_en": "Outlaw!",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 79,
+      "track_number": 30,
+      "title_ja": "また何か見えた......",
+      "title_ja_kana": "また なにかみえた……",
+      "title_en": "I Saw Something Again...",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 24,
+      "track_number": 31,
+      "title_ja": "滝壺の洞窟",
+      "title_ja_kana": "たきつぼのどうくつ",
+      "title_en": "Waterfall Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 12,
+      "track_number": 32,
+      "title_ja": "カクレオンのお店",
+      "title_ja_kana": "カクレオンのおみせ",
+      "title_en": "Kecleon's Shop",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 134,
+      "track_number": 33,
+      "title_ja": "ドクローズ",
+      "title_ja_kana": "ドクローズ",
+      "title_en": "Team Skull",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 25,
+      "track_number": 34,
+      "title_ja": "リンゴの森",
+      "title_ja_kana": "リンゴのもり",
+      "title_en": "Apple Woods",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 26,
+      "track_number": 35,
+      "title_ja": "沿岸の岩場",
+      "title_ja_kana": "えんがんのいわば",
+      "title_en": "Craggy Coast",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 27,
+      "track_number": 36,
+      "title_ja": "横穴と横道",
+      "title_ja_kana": "よこあなと よこみち",
+      "title_en": "Cave and Side Path",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 28,
+      "track_number": 37,
+      "title_ja": "ツノやま",
+      "title_ja_kana": "ツノやま",
+      "title_en": "Mt. Horn",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 29,
+      "track_number": 38,
+      "title_ja": "濃霧の森",
+      "title_ja_kana": "のうむのもり",
+      "title_en": "Foggy Forest",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 30,
+      "track_number": 39,
+      "title_ja": "熱水の洞窟",
+      "title_ja_kana": "ねっすいのどうくつ",
+      "title_en": "Steam Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 31,
+      "track_number": 40,
+      "title_ja": "熱水の洞窟 最上部",
+      "title_ja_kana": "ねっすいのどうくつ さいじょうぶ",
+      "title_en": "Upper Steam Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 32,
+      "track_number": 41,
+      "title_ja": "エレキ平原",
+      "title_ja_kana": "エレキへいげん",
+      "title_en": "Amp Plains",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 33,
+      "track_number": 42,
+      "title_ja": "エレキ平原 奥地",
+      "title_ja_kana": "エレキへいげん おくち",
+      "title_en": "Far Amp Plains",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 11,
+      "track_number": 43,
+      "title_ja": "モンスターハウスだ！",
+      "title_ja_kana": "モンスターハウスだ！",
+      "title_en": "Monster House!",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 133,
+      "track_number": 44,
+      "title_ja": "迫る恐怖",
+      "title_ja_kana": "せまるきょうふ",
+      "title_en": "Rising Fear",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: せまるきょうふ (べつばん・すいてい); original Darkness: せまるきょうふ (べつばん・すいてい)"
+    },
+    {
+      "id": 34,
+      "track_number": 45,
+      "title_ja": "北の砂漠",
+      "title_ja_kana": "きたのさばく",
+      "title_en": "Northern Desert",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 35,
+      "track_number": 46,
+      "title_ja": "流砂の洞窟",
+      "title_ja_kana": "りゅうさのどうくつ",
+      "title_en": "Quicksand Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 36,
+      "track_number": 47,
+      "title_ja": "流砂の洞窟 最深部",
+      "title_ja_kana": "りゅうさのどうくつ さいしんぶ",
+      "title_en": "Quicksand Pit",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 37,
+      "track_number": 48,
+      "title_ja": "水晶の洞窟",
+      "title_ja_kana": "すいしょうのどうくつ",
+      "title_en": "Crystal Cave",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: すいしょうのどうくつ (べつばん・すいてい); original Darkness: すいしょうのどうくつ (べつばん・すいてい)"
+    },
+    {
+      "id": 38,
+      "track_number": 49,
+      "title_ja": "大水晶の道",
+      "title_ja_kana": "だいすいしょうのみち",
+      "title_en": "Crystal Crossing",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 72,
+      "track_number": 50,
+      "title_ja": "一日の終わりに",
+      "title_ja_kana": "いちにちの おわりに",
+      "title_en": "At the End of the Day",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 80,
+      "track_number": 51,
+      "title_ja": "未来世界で",
+      "title_ja_kana": "みらいせかいで",
+      "title_en": "In the Future",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: みらいせかいで (べつばん・すいてい); original Darkness: みらいせかいで"
+    },
+    {
+      "id": 81,
+      "track_number": 52,
+      "title_ja": "星の停止",
+      "title_ja_kana": "ほしのていし",
+      "title_en": "Planet's Paralysis",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 39,
+      "track_number": 53,
+      "title_ja": "空間の洞窟",
+      "title_ja_kana": "くうかんのどうくつ",
+      "title_en": "Chasm Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 40,
+      "track_number": 54,
+      "title_ja": "暗闇の丘",
+      "title_ja_kana": "くらやみのおか",
+      "title_en": "Dark Hill",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 41,
+      "track_number": 55,
+      "title_ja": "封印の岩場",
+      "title_ja_kana": "ふういんのいわば",
+      "title_en": "Sealed Ruin",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 42,
+      "track_number": 56,
+      "title_ja": "封印の岩場 最奥部",
+      "title_ja_kana": "ふういんのいわば さいおうぶ",
+      "title_en": "Sealed Ruin Pit",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 43,
+      "track_number": 57,
+      "title_ja": "黒の森",
+      "title_ja_kana": "くろのもり",
+      "title_en": "Dusk Forest",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 44,
+      "track_number": 58,
+      "title_ja": "森の高台",
+      "title_ja_kana": "もりのたかだい",
+      "title_en": "Deep Dusk Forest",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 75,
+      "track_number": 59,
+      "title_ja": "暗黒の力",
+      "title_ja_kana": "あんこくのちから",
+      "title_en": "The Power of Darkness",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 61,
+      "track_number": 60,
+      "title_ja": "キザキの森",
+      "title_ja_kana": "キザキのもり",
+      "title_en": "Treeshroud Forest",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 46,
+      "track_number": 61,
+      "title_ja": "磯の洞窟",
+      "title_ja_kana": "いそのどうくつ",
+      "title_en": "Brine Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 47,
+      "track_number": 62,
+      "title_ja": "磯の洞窟 最深部",
+      "title_ja_kana": "いそのどうくつ さいしんぶ",
+      "title_en": "Lower Brine Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 48,
+      "track_number": 63,
+      "title_ja": "幻の大地",
+      "title_ja_kana": "まぼろしのだいち",
+      "title_en": "Hidden Land",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 49,
+      "track_number": 64,
+      "title_ja": "幻の大地 奥地",
+      "title_ja_kana": "まぼろしのだいち おくち",
+      "title_en": "Hidden Highland",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 17,
+      "track_number": 65,
+      "title_ja": "ヨノワールとの戦い",
+      "title_ja_kana": "ヨノワールとのたたかい",
+      "title_en": "Battle against Dusknoir",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 77,
+      "track_number": 66,
+      "title_ja": "時の歯車",
+      "title_ja_kana": "ときのはぐるま",
+      "title_en": "Time Gear",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 82,
+      "track_number": 67,
+      "title_ja": "時の海を越えて",
+      "title_ja_kana": "ときのうみを こえて",
+      "title_en": "Through the Sea of Time",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: ときのうみを こえて (べつばん・すいてい); original Darkness: ときのうみを こえて (べつばん・すいてい)"
+    },
+    {
+      "id": 83,
+      "track_number": 68,
+      "title_ja": "未来へ託されたもの",
+      "title_ja_kana": "みらいへ たくされたもの",
+      "title_en": "In the Hands of Fate",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: みらいへ たくされたもの (べつばん・すいてい); original Darkness: みらいへ たくされたもの (べつばん・すいてい)"
+    },
+    {
+      "id": 50,
+      "track_number": 69,
+      "title_ja": "時限の塔",
+      "title_ja_kana": "じげんのとう",
+      "title_en": "Temporal Tower",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 51,
+      "track_number": 70,
+      "title_ja": "時限の塔 最上部",
+      "title_ja_kana": "じげんのとう さいじょうぶ",
+      "title_en": "Temporal Spire",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 108,
+      "track_number": 71,
+      "title_ja": "時限の塔 頂上",
+      "title_ja_kana": "じげんのとう ちょうじょう",
+      "title_en": "Temporal Pinnacle",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: じげんのとう ちょうじょう (べつばん・すいてい); original Darkness: じげんのとう ちょうじょう (べつばん・すいてい)"
+    },
+    {
+      "id": 132,
+      "track_number": 72,
+      "title_ja": "闇に染まるもの",
+      "title_ja_kana": "やみにそまるもの",
+      "title_en": "Down a Dark Path",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 16,
+      "track_number": 73,
+      "title_ja": "決戦！ディアルガ！",
+      "title_ja_kana": "けっせん！ ディアルガ！",
+      "title_en": "Dialga's Fight to the Finish!",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: けっせん！ ディアルガ！ (べつばん・すいてい); original Darkness: けっせん！ ディアルガ！ (べつばん・すいてい)"
+    },
+    {
+      "id": 84,
+      "track_number": 74,
+      "title_ja": "動き出した時間",
+      "title_ja_kana": "うごきだしたじかん",
+      "title_en": "Time Restored",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: うごきだしたじかん (べつばん・すいてい); original Darkness: うごきだしたじかん (べつばん・すいてい)"
+    },
+    {
+      "id": 85,
+      "track_number": 75,
+      "title_ja": "ずっと忘れない......",
+      "title_ja_kana": "ずっと わすれない……",
+      "title_en": "Don't Ever Forget...",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: ずっと わすれない…… (べつばん・すいてい); original Darkness: ずっと わすれない…… (べつばん・すいてい)"
+    },
+    {
+      "id": 121,
+      "track_number": 76,
+      "title_ja": "生きて帰らなきゃ",
+      "title_ja_kana": "いきて かえらなきゃ",
+      "title_en": "Have to Get Home",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 122,
+      "track_number": 77,
+      "title_ja": "離れていく......",
+      "title_ja_kana": "はなれていく……",
+      "title_en": "Farther Away...",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 86,
+      "track_number": 78,
+      "title_ja": "平和への願い",
+      "title_ja_kana": "へいわへのねがい",
+      "title_en": "A Wish for Peace",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 88,
+      "track_number": 79,
+      "title_ja": "蘇る記憶",
+      "title_ja_kana": "よみがえるきおく",
+      "title_en": "Memories Returned",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: よみがえるきおく (べつばん・すいてい); original Darkness: よみがえるきおく (べつばん・すいてい)"
+    },
+    {
+      "id": 89,
+      "track_number": 80,
+      "title_ja": "エンディング イントロ",
+      "title_ja_kana": "エンディング イントロ",
+      "title_en": "Ending Theme Intro",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 90,
+      "track_number": 81,
+      "title_ja": "エンディング",
+      "title_ja_kana": "エンディング",
+      "title_en": "Ending Theme",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 91,
+      "track_number": 82,
+      "title_ja": "エピローグ",
+      "title_ja_kana": "エピローグ",
+      "title_en": "Epilogue Theme",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 52,
+      "track_number": 83,
+      "title_ja": "神秘の森",
+      "title_ja_kana": "しんぴのもり",
+      "title_en": "Mystifying Forest",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 10,
+      "track_number": 84,
+      "title_ja": "今日も頑張ろう！",
+      "title_ja_kana": "きょうも がんばろう！",
+      "title_en": "Do Your Best, as Always!",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 53,
+      "track_number": 85,
+      "title_ja": "吹雪の島 (救助隊メドレー)",
+      "title_ja_kana": "ふぶきのしま（きゅうじょたいメドレー）",
+      "title_en": "Blizzard Island Rescue Team Medley",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: ふぶきのしま（きゅうじょたいメドレー） (べつばん・すいてい); original Darkness: ふぶきのしま（きゅうじょたいメドレー） (べつばん・すいてい)"
+    },
+    {
+      "id": 54,
+      "track_number": 86,
+      "title_ja": "閉ざされた海",
+      "title_ja_kana": "とざされたうみ",
+      "title_en": "Surrounded Sea",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 60,
+      "track_number": 87,
+      "title_ja": "奇跡の海",
+      "title_ja_kana": "きせきのうみ",
+      "title_en": "Miracle Sea",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 56,
+      "track_number": 88,
+      "title_ja": "番人の洞窟",
+      "title_ja_kana": "ばんにんのどうくつ",
+      "title_en": "Aegis Cave",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 18,
+      "track_number": 89,
+      "title_ja": "伝説への挑戦",
+      "title_ja_kana": "でんせつへのちょうせん",
+      "title_en": "Defy the Legends",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: でんせつへのちょうせん (べつばん・すいてい); original Darkness: でんせつへのちょうせん (べつばん・すいてい)"
+    },
+    {
+      "id": 57,
+      "track_number": 90,
+      "title_ja": "隠された遺跡",
+      "title_ja_kana": "かくされたいせき",
+      "title_en": "Concealed Ruins",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 58,
+      "track_number": 91,
+      "title_ja": "修行の山",
+      "title_ja_kana": "しゅぎょうのやま",
+      "title_en": "Mt. Travail",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 59,
+      "track_number": 92,
+      "title_ja": "悪夢の中",
+      "title_ja_kana": "あくむのなか",
+      "title_en": "In the Nightmare",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 123,
+      "track_number": 93,
+      "title_ja": "パルキア襲来！",
+      "title_ja_kana": "パルキアしゅうらい！",
+      "title_en": "Palkia's Onslaught!",
+      "kana_evidence": "Old kana-only estimated alternate annotation removed; original Time: パルキアしゅうらい！ (べつばん・すいてい); original Darkness: パルキアしゅうらい！ (べつばん・すいてい)"
+    },
+    {
+      "id": 62,
+      "track_number": 94,
+      "title_ja": "闇の火口",
+      "title_ja_kana": "やみのかこう",
+      "title_en": "Dark Crater",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 63,
+      "track_number": 95,
+      "title_ja": "闇の火口 最深部",
+      "title_ja_kana": "やみのかこう さいしんぶ",
+      "title_en": "Deep Dark Crater",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 55,
+      "track_number": 96,
+      "title_ja": "ランダムダンジョン 1",
+      "title_ja_kana": "ランダムダンジョン１",
+      "title_en": "Random Dungeon Theme 1",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 45,
+      "track_number": 97,
+      "title_ja": "ランダムダンジョン 2",
+      "title_ja_kana": "ランダムダンジョン２",
+      "title_en": "Random Dungeon Theme 2",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 3,
+      "track_number": 98,
+      "title_ja": "ガラガラ道場",
+      "title_ja_kana": "ガラガラどうじょう",
+      "title_en": "Marowak Dojo",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 129,
+      "track_number": 99,
+      "title_ja": "ペリッパーの島",
+      "title_ja_kana": "ペリッパーのしま",
+      "title_en": "Pelipper Island",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 71,
+      "track_number": 100,
+      "title_ja": "おやすみなさい 2 (未使用)",
+      "title_ja_kana": "おやすみなさい 2 (みしよう)",
+      "title_en": "Goodnight Alternate (Unused)",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 92,
+      "track_number": 101,
+      "title_ja": "タイトルキャッチ 2 (未使用)",
+      "title_ja_kana": "タイトルキャッチ 2 (みしよう)",
+      "title_en": "Title Theme Alternate 1 (Unused)",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    },
+    {
+      "id": 93,
+      "track_number": 102,
+      "title_ja": "タイトルキャッチ 3 (未使用)",
+      "title_ja_kana": "タイトルキャッチ 3 (みしよう)",
+      "title_en": "Title Theme Alternate 2 (Unused)",
+      "kana_evidence": "Common title table; Time/Darkness candidate comparison"
+    }
+  ]
+}

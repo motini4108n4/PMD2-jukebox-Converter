@@ -19,3 +19,7 @@ GCC C++ ランタイムの対応ソースと zlib 1.3.2-2 の MSYS2 固定ビル
 FFmpeg/ffprobe/LAME は公開済み GTI と同じ、コンパイラ診断文中の絶対パスを匿名化したバイナリです。匿名化による変換コード自体の変更はありません。元と配布版のハッシュ、匿名化手順は source-audio-runtime.lock.json、audio-runtime.lock.json、tools/sanitize_audio_paths.py に記録しました。
 
 Windows 標準の GDI+ をユーザー選択カバーのプレビューと BMP 変換に利用します（ライブラリの追加同梱なし）。タグの書き込みは同梱した Mutagen のみで行い、tag-cli/TagLib は同梱・使用しません。
+
+../corresponding_source/ などの相対パスは、タグ付きソース内の app/ を基準としています。対応ソースの取得手順は [BUILD_FROM_REPOSITORY.md](BUILD_FROM_REPOSITORY.md) を参照してください。
+
+UIアイコンの作成: motiti（もちち）。既存アイコンを本人が手作業で作成したものです。図柄に関する各権利者の権利表記は維持します。

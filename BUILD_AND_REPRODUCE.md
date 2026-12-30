@@ -1,15 +1,11 @@
-# ビルドと再現
+# Build and reproduction / ビルド手順
 
-Windows x64、CPython 3.13、MSYS2 UCRT64 の GCC 16.2、Meson、Ninja、pkg-config、GLib、SDL2、zlib を用意します。`build.ps1 -Python <python.exe> -Msys <ucrt64/bin>` はDeSmuME、解析ツール、ICO付きランチャーをビルドします。書き込み可能な独立コピーで実行してください。既存の製品フォルダでは実行しないでください。
+v1.1 のアプリソースは app/ にあります。対応する第三者ソース ZIP は同版リリースに添付されています。
 
-FFmpeg/LAME のビルド手順と対応ソースは `../corresponding_source/USUM_Audio_Corresponding_Source.zip` にあります。`AUDIO_BUILD_AND_LICENSES.md` を参照してください。配布バイナリは公開済みGTIの匿名化版とSHA-256が一致します。バイト単位の再現は保証しません。
+The matching application source is in app/. The third-party corresponding source archives are attached to the v1.1 release.
 
-Mutagen 1.48.1 は ../corresponding_source/Mutagen-1.48.1-Source-no-test-media.zip の純 Python ソースを runtime/Lib/mutagen に展開します。package_runtime.py に同じ手順を含めています。Rust/TagLib は不要です。
+- [対応ソースの取得・SHA-256照合 / Source and SHA-256 verification](https://github.com/motini4108n4/PMD2-jukebox-Converter/blob/v1.1/BUILD_FROM_REPOSITORY.md)
+- [app/BUILD_AND_REPRODUCE.md](https://github.com/motini4108n4/PMD2-jukebox-Converter/blob/v1.1/app/BUILD_AND_REPRODUCE.md)
+- [v1.1 release](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.1)
 
-Python本体と依存ソースは `../corresponding_source/python`、GCC/MinGW等は音声ソースZIPと `../corresponding_source/runtime` にあります。CPython公式バイナリと各依存DLLの全てを同一バイトで再構築したことは確認できていません。Microsoftの再頒布物は同梱せず、利用先の公式再頒布パッケージを使用します。
-
-
-音声バイナリは GTI 公開版の匿名化済みファイルを使用します。共有ソースの音声ビルドを行った後、tools/sanitize_audio_paths.py を使って同じ匿名化を適用できます。元と最終版の SHA-256 は各 lock.json を参照してください。
-
-
-配布ソース ZIP は app/、corresponding_source/ の構造を維持して展開します。アプリソース ZIP と Python・ランタイム ソース ZIP を同一の親フォルダに展開してください。共通音声ソース ZIP (PMD2-jukebox_Audio_Corresponding_Source.zip) は corresponding_source/USUM_Audio_Corresponding_Source.zip という名前で配置して、内部のビルド手順を参照してください。既存のアプリソースと DeSmuME の再ビルド手順は維持しています。
+The documented procedure supports functional rebuilding; byte-identical recompilation across arbitrary toolchains is not claimed.

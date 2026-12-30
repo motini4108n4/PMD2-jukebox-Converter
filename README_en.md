@@ -1,57 +1,48 @@
 # PMD2-jukebox Converter
 
-A Windows application for extracting audio from `.nds` files of Pokémon Mystery Dungeon: Explorers of Time, Explorers of Darkness, and Explorers of Sky and converting it into common audio formats with track names and metadata.
+An audio conversion tool for Windows x64, supporting Japanese editions of Pokémon Mystery Dungeon: Explorers of Sky, Time and Darkness. Select your own ROM. No ROMs, game audio or cover art are included. Other regions have not been verified.
 
-## System requirements
+Launch PMD2-jukebox_Converter.exe, choose a ROM and output directory, and select tracks. The tool supports WAV, FLAC, MP3 and ALAC, per-track and shared loop settings, target duration, fades, metadata tags and a user-selected local cover. Track-title language is independent of UI language. Existing outputs are protected.
 
-- Windows 10 or later, 64-bit
+CLI examples:
 
-## How to use
+~~~powershell
+.\PMD2-jukebox_Converter.exe --cli 'C:\path\game.nds' --list
+.\PMD2-jukebox_Converter.exe --cli 'C:\path\game.nds' --ids 2 16 --output 'C:\path\new-output' --format FLAC --passes 2
+~~~
 
-1. Copy your own dumped `.nds` ROM of Pokémon Mystery Dungeon: Explorers of Time, Explorers of Darkness, or Explorers of Sky to a location of your choice.
-2. Extract the ZIP and launch `PMD2-jukebox_Converter.exe` without moving any of the included files or folders.
-3. Select the `.nds` file.
-4. Set the output format, GUI language, track-name language, track selection, loop options, target playback duration, crossfade, parallel worker count, metadata, and cover art.
-5. Start conversion. You can stop a batch in progress from the application.
+See OPENING_FIX.md and data/title_normalization_v7.json for the Time/Darkness opening repair, track title evidence and remaining loop verification. Track details show internal IDs and evidence.
 
-## Conversion and metadata
+See VALIDATION_RELEASE.md for verified and unverified items. The distribution does not include ROMs, game recordings or private run logs.
 
-- WAV, MP3, ALAC, and FLAC output
-- Japanese (hiragana or kanji) and English track names, with independently selectable GUI language
-- Manual loop count or automatic loop count based on a target duration
-- Loop crossfade and parallel conversion
-- Title, artist, album, composer, genre, and track number tags
-- Cover art embedding from a usable image
+Requires Windows 10/11 x64 and the Microsoft Visual C++ 2015–2022 x64 Redistributable. Microsoft redistributable DLLs are not bundled. See BUILD_AND_REPRODUCE.md and THIRD_PARTY.md for build and license details.
 
-Track-title matching, opening repairs, and loop checks were performed on the Japanese editions of all three games. Waveform agreement has not been confirmed for every track. See the [validation report](VALIDATION_RELEASE.md) for the tested scope and outstanding checks.
+Metadata uses Mutagen 1.48.1 with the same audio-focused FFmpeg build as USUM/GTI. No default cover artwork is shipped. Choose your own PNG/JPEG/BMP if desired.
 
-## Output location
 
-The application creates an `output` folder in the selected output parent folder and saves converted files there. By default, the parent is the folder containing the EXE. You can select another parent folder using the GUI button. Logs are saved in the `logs` folder beside the EXE.
+## Track order and titles for Time and Darkness
 
-## Additional notes
+The verified Japanese Explorers of Time and Darkness ROMs use a shared 102-track list of registered titles. Order and Japanese (kanji/kana) and English titles come from `data/time_dark_track_order.json`. The selected ROM retains its own audio, instrument banks and loop metadata. ID0064 is track 1; ID0001 and unregistered tracks are excluded. The three registered unused tracks are placed last. Explorers of Sky retains its original jukebox order and title mapping.
 
-- Choose whether to include tracks without registered titles in a batch using the corresponding setting.
-- When you select a usable cover image, it is embedded in the metadata. If the image is unavailable, the output has no cover. Cover images are not included.
-- The application contains no game data or converted music. Provide your own files that you are authorized to use.
-- If the application does not start, install the [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
-- North American and European editions of Explorers of Sky have experimental support, but conversion has not been verified.
+Known non-looping tracks do not receive a fade-out. For PCM16, an edge frame is silent when all channels have absolute amplitude at most 32 (about -60.2 dBFS). A continuous silent edge of at least one second is shortened to leave precisely 0.5 seconds. Entirely silent data, shorter edges, internal pauses, looped tracks and tracks with unknown loop status are not altered by this edge processing.
 
-## Credits
+## Changes in v1.1
 
-Code: Codex
+- Up to eight parallel conversions can be selected (default: two); choose a level appropriate for the available RAM and CPU resources. The original audio processing and loop handling remain unchanged.
+- For the verified Japanese ROMs, the headless emulator stabilizes two initial RTC register responses to the same observed startup profile, then uses normal RTC behavior. This prevents a known source of naturally varying performances without processing the recorded audio. Captures stop before recording if the expected startup signature is not observed. Unverified ROMs retain the standard RTC behavior.
+- Corrected the Japanese title of “Crossing the Sea of Time” and the English spelling “Sentry Duty”.
+- Composer tags can include the soundtrack-wide music staff credit. The defaults follow the title language: `飯吉新,坂本英城,いとうけいすけ` or `Arata Iiyoshi,Hideki Sakamoto,Keisuke Ito`. These names are game-wide credits, not individual track composer attribution. Japanese, English, custom and no composer options are available. Existing artist and album settings remain unchanged. The genre default is `Soundtrack` in every UI language.
 
-Track naming, configuration, fixes, and other adjustments: もちち (motiti)
+Credit references: [noisycroak production credits](https://www.noisycroak.co.jp/works/product/pokedan_timedark.html) and [Nintendo's Explorers of Sky manual](https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_PokemonMysteryDungeonExplorersOfSky_EN.pdf#page=29).
 
-## Licenses
 
-The original application code is licensed under GPL-3.0-or-later. Third-party software and materials are subject to their respective licenses.
+The matching application source and build scripts are in [app/](app/). See [BUILD_FROM_REPOSITORY.md](BUILD_FROM_REPOSITORY.md) for the repository layout, dependency sources, and SHA-256 verification.
 
-- [LICENSE](LICENSE): application license text
-- [LICENSE_SCOPE.md](LICENSE_SCOPE.md): license scope
-- [THIRD_PARTY.md](THIRD_PARTY.md): third-party license notices and credits
-- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md): build and reproduction instructions
-- Inside the Windows x64 distribution ZIP: license texts and notices are included in `LICENSE`, `THIRD_PARTY.md`, and `licenses/` and `runtime/`.
-- [Corresponding sources](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.0-source): application and third-party component sources and build materials.
 
-Rights to game names, trademarks, music and images remain with their respective owners. This is an unofficial fan-made tool.
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1 release](https://github.com/motini4108n4/PMD2-jukebox-Converter/releases/tag/v1.1)
+
+
+
+V1.1 verification: all 357 tracks in the three Japanese editions matched in full-length PCM in independent four- and eight-worker captures, and matched observed natural DeSmuME recordings. In a controlled 12-track test (Core i7-12700, 32 GB RAM), four workers took 31.84 seconds and eight took 26.06 seconds (18.2% shorter), with all 12 output SHA-256 hashes identical. Actual speed varies with hardware and workload.
+
+[Validation results](REVISION_QA.md)
